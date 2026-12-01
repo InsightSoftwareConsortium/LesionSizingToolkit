@@ -35,7 +35,7 @@ namespace itk
  *  and simulation of pituitary surgery."
  *  In: MICCAI.  (2005) 9-16
  *
- * \ingroup IntensityImageFilters  Multithreaded
+ * \ingroup IntensityImageFilters  MultiThreaded
  * \ingroup LesionSizingToolkit
  */
 namespace Function

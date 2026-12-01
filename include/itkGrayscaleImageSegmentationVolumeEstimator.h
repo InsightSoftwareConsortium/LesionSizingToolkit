@@ -37,7 +37,6 @@ namespace itk
  *
  * The pixels size is, of course, taken into account.
  *
- * \ingroup SpatialObjectFilters
  * \ingroup LesionSizingToolkit
  */
 template <unsigned int NDimension>

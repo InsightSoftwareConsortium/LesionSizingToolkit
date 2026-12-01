@@ -32,7 +32,6 @@ namespace itk
  * output a segmentation of the output level set. Threshold this at 0 and you
  * will get the zero set.
  *
- * \ingroup SpatialObjectFilters
  * \ingroup LesionSizingToolkit
  */
 template <unsigned int NDimension>
