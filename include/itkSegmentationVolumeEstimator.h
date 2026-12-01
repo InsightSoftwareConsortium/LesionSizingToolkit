@@ -32,7 +32,6 @@ namespace itk
  *
  * SpatialObjects are used as input of this class.
  *
- * \ingroup SpatialObjectFilters
  * \ingroup LesionSizingToolkit
  */
 template <unsigned int NDimension>

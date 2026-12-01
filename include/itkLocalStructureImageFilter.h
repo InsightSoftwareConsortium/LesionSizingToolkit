@@ -42,7 +42,7 @@ namespace itk
  * IEEE Transactions on Visualization and Computer Graphics
  * Vol 6. No. 2. April-June 2000.
  *
- * \ingroup IntensityImageFilters  Multithreaded
+ * \ingroup IntensityImageFilters  MultiThreaded
  * \ingroup LesionSizingToolkit
  */
 namespace Function
